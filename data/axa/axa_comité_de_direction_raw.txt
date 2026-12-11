@@ -1,0 +1,52 @@
+SOURCE : https://www.axa.com/fr/a-propos-d-axa/membres-comite-direction
+DATE_COLLECTE : 2026-12-10
+============================================================
+
+A propos d'AXA
+Membres du Comité de Direction
+Le Directeur Général a décidé de s'appuyer sur un Comité de Direction pour l'assister dans le pilotage de la gestion opérationnelle du Groupe.
+Thomas Buberl
+Directeur Général d'AXA
+George Stansfield
+Directeur général adjoint du Groupe, Secrétaire général, AXA Japon, AXA Chine et Hong Kong
+Guillaume Borie
+Directeur Finance, Stratégie, Souscription, Risques et Technologie du Groupe
+Helen Browne
+Administratrice d'AXA représentant les salariés actionnaires
+Matthieu Caillat
+Directeur Technologie & IA du Groupe, Directeur Général d’AXA Group Operations
+Patrick Cohen
+Directeur général AXA Europe et Santé
+Ulrike Decoene
+Directrice de la Communication, de la Marque et du Développement Durable du Groupe
+Hassan El-Shabrawishi
+Directeur général marchés Internationaux (Afrique, Turquie, Moyen-Orient, Amérique Latine, Thaïlande, Indonésie, Philippines, Inde)
+Françoise Gilles
+Directrice des Risques du Groupe
+Scott Gunter
+Directeur Général d'AXA XL
+Mathieu Godart
+Directeur Général AXA France
+Alban de Mailly Nesle
+Directeur Financier du Groupe
+Astrid Panosyan-Bouvet
+Directrice des Ressources Humaines du Groupe
+Karima Silvent
+Secrétaire générale adjointe du Groupe, en charge des ressources humaines, de la conformité, de l’audit, d’AXA EssentiALL et du GIE AXA
+Anu Venkataraman
+Directrice de la Stratégie et des Relations Investisseurs du Groupe
+[Portrait] thomas-buberl
+[Portrait] stansfield-george
+[Portrait] guillaume-borie
+[Portrait] helen-browne
+[Portrait] matthieu-caillat
+[Portrait] patrick-cohen
+[Portrait] ulrike-decoene
+[Portrait] hassan-el-shabrawishi
+[Portrait] francoise-gilles
+[Portrait] scott-gunter
+[Portrait] mathieu-godart
+[Portrait] alban-de-mailly-nesle
+[Portrait] astrid-panosyan-bouvet
+[Portrait] karima-silvent
+[Portrait] anu-venkataraman
